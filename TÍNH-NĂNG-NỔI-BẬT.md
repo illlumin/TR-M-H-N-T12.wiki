@@ -1,4 +1,3 @@
-# 📌 Hướng dẫn sử dụng trạm hàn T12 thông minh
 
 Dự án trạm hàn T12 này được thiết kế nhằm cung cấp khả năng điều khiển chính xác nhiệt độ đầu hàn bằng thuật toán PID, màn hình OLED thân thiện và nhiều tính năng thông minh giúp nâng cao trải nghiệm người dùng.
 
