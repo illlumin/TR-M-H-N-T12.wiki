@@ -8,12 +8,7 @@
 - Phát hiện kết nối đầu hàn và rung tay cầm
 - Hiển thị điện áp, nhiệt độ MCU, hỗ trợ EEPROM
 - Tương thích với nhiều loại tip T12 khác nhau
-- Hỗ trợ cả MOSFET kênh N
----
-
-## 🧭 Mục đích của Wiki
-
-Trang Wiki này cung cấp đầy đủ thông tin về cách lắp ráp, sử dụng, cấu hình và mở rộng trạm hàn TR-MHN-T12.
+--
 
 Tại đây, bạn sẽ tìm thấy:
 - ⚙️ Cài đặt và sử dụng phần mềm
