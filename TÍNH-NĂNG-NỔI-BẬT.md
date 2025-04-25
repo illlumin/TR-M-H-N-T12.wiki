@@ -48,9 +48,6 @@ Dự án trạm hàn T12 này được thiết kế nhằm cung cấp khả năn
 - 🔄 **Hỗ trợ thay tip nóng (Hot-plug)**
   - Khi thay đầu hàn, hệ thống tự động hiện menu chọn loại tip tương ứng.
 
-- 💡 **Tương thích MOSFET kênh N và P**
-  - Linh hoạt thiết kế mạch công suất tùy theo yêu cầu của người dùng.
-
 ---
 
 ## ⏱️ Thao tác nhanh
